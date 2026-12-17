@@ -2,7 +2,6 @@
   "package-id" : "ch.fhir.ig.ch-emed",
   "version" : "6.0.1",
   "path" : "http://fhir.ch/ig/ch-emed/6.0.1",
-  "ci-build" : "https://build.fhir.org/ig/hl7ch/ch-emed",
   "mode" : "technical-correction",
   "status" : "trial-use",
   "sequence" : "STU 6",
