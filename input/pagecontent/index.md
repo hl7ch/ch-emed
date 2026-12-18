@@ -22,11 +22,7 @@ To explain the different focus areas in more detail, there is a guidance section
 * [Authorship (Author(s) & Timestamp)](authorship.html)
 * [Relationship Between Documents](relationship-between-documents.html)
 
-<div markdown="1" class="stu-note">
-
 [Changelog](changelog.html) with significant changes, open and closed issues.
-
-</div>
 
 **Download**: You can download this implementation guide in [npm format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).
 
