@@ -1,12 +1,13 @@
 
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
-### STU 6 Sequence - v6.0.1 (unreleased)
+### STU 6 Sequence - v6.0.1 (2026-12-18)
 Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
 * [#340](https://github.com/hl7ch/ch-emed/issues/340): Update dependencies
    * CH Core: 6.0.0 -> 7.0.0
-   * hl7.terminology.r4: 7.0.1 -> 7.4.0
-   * hl7.fhir.uv.extensions.r4: 5.2.0 -> 5.3.0
+   * CH Term: 3.5.x (new direct dependency)
+   * hl7.terminology.r4: 7.0.1 -> 7.5.0
+   * hl7.fhir.uv.extensions.r4: 5.2.0 -> 5.4.1
 
 ### STU 6 Sequence - v6.0.0 (2025-12-16)
 

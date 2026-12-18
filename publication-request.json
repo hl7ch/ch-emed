@@ -2,10 +2,10 @@
   "package-id" : "ch.fhir.ig.ch-emed",
   "version" : "6.0.1",
   "path" : "http://fhir.ch/ig/ch-emed/6.0.1",
-  "mode" : "milestone",
+  "mode" : "technical-correction",
   "status" : "trial-use",
   "sequence" : "STU 6",
-  "desc" : "HL7 Switzerland STU 6",
+  "desc" : "HL7 Switzerland STU 6 Technical Correction",
   "changes" : "changelog.html",
   "first" : false
 }
